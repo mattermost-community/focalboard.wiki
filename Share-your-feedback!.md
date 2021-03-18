@@ -2,7 +2,7 @@ Are you interested in influencing the future of the Focalboard open source proje
 
 Here's how you can get involved: 
 
-1. Suggest a feature. Create a new issue pre-fixed with "Enhancement:" and share your idea! We'll add an `enhancement` label after review: https://github.com/mattermost/focalboard/issues/new
+1. Suggest a feature. Create a new issue pre-fixed with "Feature Request:" and share your idea! We'll add an `feature-request` label after review: https://github.com/mattermost/focalboard/issues/new
 
 2. Report bug. File a bug report: https://github.com/mattermost/focalboard/issues/new?assignees=&labels=bug&template=bug_report.md&title=
 
