@@ -6,4 +6,4 @@ Here's how you can get involved:
 
 2. **Report a Bug**. File a bug report: https://github.com/mattermost/focalboard/issues/new?assignees=&labels=bug&template=bug_report.md&title=
 
-3. **Talk to us!** Join our community forum: https://forum.mattermost.org/t/focalboard-discussion/11377
+3. **Talk to us!** Join our community forum: https://community.mattermost.com/core/channels/focalboard
